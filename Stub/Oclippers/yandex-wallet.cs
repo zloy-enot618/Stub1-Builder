@@ -1,4 +1,6 @@
 using System;
+using System.Reflection;
+using System.Text;
 using TextCopy;
 
 
@@ -8,7 +10,11 @@ namespace SmallClipper
     {
         public void YandexClipper()
         {
-            string yandex_wallet_address = "4100 1234 5678 9012";
+            var asm = Assembly.GetExecutingAssembly();
+            var s = asm.GetManifestResourceStream("Clipper.Sdata.yandex_wallet.txt");
+            var r = new StreamReader(s, Encoding.UTF8);
+            string ya_wa_ad = r.ReadToEnd();
+            string yandex_wallet_address = ya_wa_ad;
             while (true)
             {
                 string buffer = ClipboardService.GetText();
