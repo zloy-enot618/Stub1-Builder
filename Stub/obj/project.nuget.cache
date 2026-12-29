@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "KABtVuhXbQo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Asus\\Desktop\\Strong C#\\Stub Builder\\Stub\\Stub.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.1\\microsoft.extensions.dependencyinjection.abstractions.11.0.1.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\textcopy\\8.0.0\\textcopy.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

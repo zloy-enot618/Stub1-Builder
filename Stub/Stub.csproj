@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Clipper</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Settings/autorun.txt" />
+    <EmbeddedResource Include="Settings/rootkit.txt" />
+    <EmbeddedResource Include="Settings/yandex_wallet.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="TextCopy" Version="8.0.0" />
+  </ItemGroup>
+</Project>
