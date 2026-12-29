@@ -6,12 +6,21 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <PublishSingleFile>false</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
   </PropertyGroup>
   <ItemGroup>
     <EmbeddedResource Include="Settings/autorun.txt" />
     <EmbeddedResource Include="Settings/rootkit.txt" />
-    <EmbeddedResource Include="Settings/yandex_wallet.txt" />
   </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Settings/yandex_wallet.txt" />
+    <EmbeddedResource Include="Sdata/yandex_wallet.txt" />
+  </ItemGroup>
+
   <ItemGroup>
     <PackageReference Include="TextCopy" Version="8.0.0" />
   </ItemGroup>
